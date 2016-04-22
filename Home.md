@@ -10,4 +10,4 @@
 * Typing for 15 minutes
 * Navigate to github
 * Find your heroku app 
-* If you can't find it...copy this one: [ solid-octo-computing-machine ] (../../../solid-octo-computing-machine/)
+* If you can't find it...copy this one: [ solid-octo-computing-machine ] (../../solid-octo-computing-machine/)
